@@ -1,0 +1,6 @@
+Key-Type: RSA
+Key-Length: 4096
+Name-Real: bridge
+Expire-Date: 0
+%no-protection
+%commit
